@@ -1,12 +1,15 @@
 //import { useState } from 'react';
 
+import MainPage from './components/MainPage.tsx';
 import Feed from './components/home/Feed.tsx';
-import styles from './home.module.css';
+import styles from './Home.module.css';
 
 function Home() {
   return (
     <div className={styles.page}>
-      <Feed />
+      <MainPage>
+        <Feed />
+      </MainPage>
     </div>
   );
 }
