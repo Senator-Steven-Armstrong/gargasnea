@@ -2,10 +2,10 @@
 import type { ReactNode } from 'react';
 
 import BotNav from './BotNav.tsx';
-import styles from './MainPage.module.css';
+import styles from './NavbarWrapper.module.css';
 import TopNav from './TopNav.tsx';
 
-function MainPage({ children }: { children: ReactNode }) {
+function NavbarWrapper({ children }: { children: ReactNode }) {
   return (
     <div className={styles.container}>
       <TopNav />
@@ -15,4 +15,4 @@ function MainPage({ children }: { children: ReactNode }) {
   );
 }
 
-export default MainPage;
+export default NavbarWrapper;

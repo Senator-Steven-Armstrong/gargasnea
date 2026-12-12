@@ -1,16 +1,16 @@
 //import { useState } from 'react';
 
-import MainPage from './components/MainPage.tsx';
 import Feed from './components/home/Feed.tsx';
+import NavbarWrapper from './components/NavbarWrapper.tsx';
 import styles from './Home.module.css';
 
 function Home() {
   return (
-    <div className={styles.page}>
-      <MainPage>
+    <NavbarWrapper>
+      <main className={styles.page}>
         <Feed />
-      </MainPage>
-    </div>
+      </main>
+    </NavbarWrapper>
   );
 }
 
